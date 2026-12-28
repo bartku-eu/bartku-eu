@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="bartku-eu — local-first developer" width="100%">
+  <img src="assets/banner-light.svg" alt="bartku.eu — local-first developer" width="100%">
 </picture>
 
 ### Hi, I'm Bartek 👋
@@ -12,6 +12,8 @@
 ### `01` — whoami
 
 I build local-first desktop apps for Windows and Linux (C# / .NET 10 + Avalonia) and Android apps (Kotlin + Jetpack Compose). Off the clock: a Raspberry Pi + Debian homelab.
+
+**Web** · [bartku.pl](https://bartku.pl) · [github.bartku.pl](https://github.bartku.pl)
 
 ---
 
