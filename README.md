@@ -17,7 +17,7 @@ A long time ago I learned some C++ and built websites with HTML, CSS, a bit of P
 
 So here we are: me, a terminal, and an agent that never gets tired.
 
-**Web** · [bartku.pl](https://bartku.pl) · [github.bartku.pl](https://github.bartku.pl)
+**Web** · [bartku.eu](https://bartku.eu) · [github.bartku.eu](https://github.bartku.eu)
 
 ---
 
