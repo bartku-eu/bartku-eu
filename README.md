@@ -77,4 +77,19 @@ They're built at my own pace, tested on my own hardware and may change whenever 
 
 ---
 
+### `07` — support
+
+If something here saved you some time and you feel like buying me a coffee:
+
+<a href="https://buymeacoffee.com/bartku.eu" target="_blank" rel="noopener">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/support-dark.svg">
+    <img src="assets/support-light.svg" alt="Buy me a coffee" height="56">
+  </picture>
+</a>
+
+<sub>No obligations — the apps stay free and open source either way. ☕</sub>
+
+---
+
 <sub>`bartku@local:~$` — built locally, shipped carefully.</sub>
