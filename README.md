@@ -50,17 +50,17 @@ No promises about code elegance. Promises that it works for me.
 
 ### `05` — projects
 
-> Repositories are private for now — links will appear once they go public.
-
-<!-- TODO: link each project once its repository becomes public -->
+> Public repositories are linked below. Work in progress is marked `soon`.
 
 | | Project | Description |
 |:---:|---|---|
-| <img src="assets/projects/noteix.png" width="44" alt=""> | **Noteix**<br>`Windows` · `soon` | Text and code editor with tabs, project tree, document diff and TextMate syntax highlighting.* |
-| <img src="assets/projects/courier.png" width="44" alt=""> | **Courier**<br>`Windows` · `soon` | Multi-tab file manager for local files and SFTP — browse, transfer and manage remote folders.* |
-| <img src="assets/projects/termsy.png" width="44" alt=""> | **Termsy**<br>`Windows` · `soon` | SSH client with a tabbed terminal, password/passphrase login and encryption support.* |
-| <img src="assets/projects/wakebyte.png" width="44" alt=""> | **Wakebyte**<br>`Windows` · `soon` | LAN control panel: Wake-on-LAN, remote shutdown/reboot over SSH, custom commands and an activity log.* |
-| <img src="assets/projects/promptlama.png" width="44" alt=""> | **PromptLama**<br>`Windows` · `soon` | Lightweight Ollama client with multiple models, attachments, documents, RAG and tools.* |
+| <img src="assets/projects/noteix.png" width="44" alt=""> | **[Noteix](https://github.com/bartku-eu/Noteix)**<br>`Windows` | Text and code editor with tabs, project tree, document diff and TextMate syntax highlighting.* |
+| <img src="assets/projects/paintly.png" width="44" alt=""> | **[Paintly](https://github.com/bartku-eu/Paintly)**<br>`Windows` | Offline raster painting app with brushes, shapes, text, selections and pen/touch support.* |
+| <img src="assets/projects/pixicon.png" width="44" alt=""> | **[PixIcon](https://github.com/bartku-eu/PixIcon)**<br>`Windows` | Lightweight image-to-icon converter: single images, folder queues, multi-size ICO/PNG output and live preview.* |
+| <img src="assets/projects/courier.png" width="44" alt=""> | **[Courier](https://github.com/bartku-eu/Courier)**<br>`Windows` | Multi-tab local and SFTP file manager with dual panes, transfer queue, saved locations and secure connections.* |
+| <img src="assets/projects/termsy.png" width="44" alt=""> | **[Termsy](https://github.com/bartku-eu/Termsy)**<br>`Windows` | SSH client with a tabbed terminal, saved hosts, server-key verification and secure secret storage.* |
+| <img src="assets/projects/wakebyte.png" width="44" alt=""> | **[Wakebyte](https://github.com/bartku-eu/Wakebyte)**<br>`Windows` | LAN client: Wake-on-LAN (direct or via SSH relay), remote shutdown/restart, network scanning and config import/export.* |
+| <img src="assets/projects/promptlama.png" width="44" alt=""> | **[PromptLama](https://github.com/bartku-eu/PromptLama)**<br>`Windows` | Minimalist desktop AI chat client for Ollama (local and Ollama Cloud) — conversations, attachments, RAG, folder tools and multiple profiles.* |
 | <img src="assets/projects/portside-mobile.png" width="44" alt=""> | **Portside Mobile**<br>`Android` · `soon` | Private Android app for managing a homelab over SSH, SFTP and Wake-on-LAN. |
 | <img src="assets/projects/txtly.png" width="44" alt=""> | **Txtly**<br>`Android` · `soon` | Lightweight text and code editor with search/replace, Markdown preview and PDF/HTML export. |
 | <img src="assets/projects/promptly-mobile.png" width="44" alt=""> | **Promptly Mobile**<br>`Android` · `soon` | Provider-neutral AI chat with five providers, attachments and local history. |
