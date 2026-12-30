@@ -50,7 +50,7 @@ No promises about code elegance. Promises that it works for me.
 
 ### `05` — projects
 
-> Public repositories are linked below. Work in progress is marked `soon`.
+> All projects are public — each name links to its repository.
 
 | | Project | Description |
 |:---:|---|---|
@@ -61,9 +61,9 @@ No promises about code elegance. Promises that it works for me.
 | <img src="assets/projects/termsy.png" width="44" alt=""> | **[Termsy](https://github.com/bartku-eu/Termsy)**<br>`Windows` | SSH client with a tabbed terminal, saved hosts, server-key verification and secure secret storage.* |
 | <img src="assets/projects/wakebyte.png" width="44" alt=""> | **[Wakebyte](https://github.com/bartku-eu/Wakebyte)**<br>`Windows` | LAN client: Wake-on-LAN (direct or via SSH relay), remote shutdown/restart, network scanning and config import/export.* |
 | <img src="assets/projects/promptlama.png" width="44" alt=""> | **[PromptLama](https://github.com/bartku-eu/PromptLama)**<br>`Windows` | Minimalist desktop AI chat client for Ollama (local and Ollama Cloud) — conversations, attachments, RAG, folder tools and multiple profiles.* |
-| <img src="assets/projects/portside-mobile.png" width="44" alt=""> | **Portside Mobile**<br>`Android` · `soon` | Private Android app for managing a homelab over SSH, SFTP and Wake-on-LAN. |
-| <img src="assets/projects/txtly.png" width="44" alt=""> | **Txtly**<br>`Android` · `soon` | Lightweight text and code editor with search/replace, Markdown preview and PDF/HTML export. |
-| <img src="assets/projects/promptly-mobile.png" width="44" alt=""> | **Promptly Mobile**<br>`Android` · `soon` | Provider-neutral AI chat with five providers, attachments and local history. |
+| <img src="assets/projects/portside-mobile.png" width="44" alt=""> | **[Portside Mobile](https://github.com/bartku-eu/Portside-Mobile)**<br>`Android` | Local Android app for managing a homelab over SSH, SFTP and Wake-on-LAN. |
+| <img src="assets/projects/txtly.png" width="44" alt=""> | **[Txtly](https://github.com/bartku-eu/txtly)**<br>`Android` | Lightweight text and source-code editor: local files/folders, Markdown preview with LaTeX, PDF/HTML export and GitHub browsing. |
+| <img src="assets/projects/promptly-mobile.png" width="44" alt=""> | **[Promptly Mobile](https://github.com/bartku-eu/promptly-mobile)**<br>`Android` | Provider-neutral AI chat app: OpenAI, Gemini, Anthropic, OpenRouter, OpenCode and Ollama Cloud in one interface — attachments and local history. |
 
 <sub>\* Linux is planned / under consideration for future releases.</sub>
 
